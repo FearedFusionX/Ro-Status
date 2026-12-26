@@ -11,9 +11,9 @@
     "uptimeMonth": "99.47%",
     "uptimeYear": "99.78%",
     "time": 335,
-    "timeDay": 444,
-    "timeWeek": 325,
-    "timeMonth": 344,
+    "timeDay": 438,
+    "timeWeek": 328,
+    "timeMonth": 346,
     "timeYear": 335,
     "dailyMinutesDown": {
       "2026-02-02": 64,
@@ -40,8 +40,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 479,
-    "timeDay": 309,
-    "timeWeek": 363,
+    "timeDay": 307,
+    "timeWeek": 354,
     "timeMonth": 365,
     "timeYear": 478,
     "dailyMinutesDown": {
@@ -67,9 +67,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.15%",
     "time": 331,
-    "timeDay": 268,
-    "timeWeek": 312,
-    "timeMonth": 352,
+    "timeDay": 287,
+    "timeWeek": 310,
+    "timeMonth": 353,
     "timeYear": 331,
     "dailyMinutesDown": {
       "2026-02-27": 2,
@@ -101,18 +101,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/accountinformation.roblox.com.ico",
     "slug": "account-information-api",
     "status": "down",
-    "uptime": "46.98%",
+    "uptime": "46.97%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 119,
-    "timeDay": 152,
-    "timeWeek": 122,
-    "timeMonth": 101,
+    "timeDay": 169,
+    "timeWeek": 118,
+    "timeMonth": 102,
     "timeYear": 119,
     "dailyMinutesDown": {
-      "2026-12-25": 1269,
+      "2026-12-26": 68,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -475,8 +476,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -489,11 +489,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "52.88%",
+    "uptimeYear": "52.92%",
     "time": 120,
     "timeDay": 197,
-    "timeWeek": 187,
-    "timeMonth": 168,
+    "timeWeek": 177,
+    "timeMonth": 170,
     "timeYear": 119,
     "dailyMinutesDown": {
       "2026-06-15": 1269,
@@ -666,8 +666,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -676,18 +675,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/assetdelivery.roblox.com.ico",
     "slug": "asset-delivery",
     "status": "down",
-    "uptime": "48.27%",
+    "uptime": "48.26%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 110,
     "timeDay": 156,
-    "timeWeek": 100,
-    "timeMonth": 93,
+    "timeWeek": 102,
+    "timeMonth": 94,
     "timeYear": 110,
     "dailyMinutesDown": {
-      "2026-12-25": 1275,
+      "2026-12-26": 74,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -1050,8 +1050,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -1067,8 +1066,8 @@
     "uptimeYear": "100.00%",
     "time": 160,
     "timeDay": 244,
-    "timeWeek": 188,
-    "timeMonth": 198,
+    "timeWeek": 189,
+    "timeMonth": 199,
     "timeYear": 160,
     "dailyMinutesDown": {}
   },
@@ -1085,11 +1084,12 @@
     "uptimeYear": "0.00%",
     "time": 113,
     "timeDay": 159,
-    "timeWeek": 86,
-    "timeMonth": 85,
+    "timeWeek": 87,
+    "timeMonth": 86,
     "timeYear": 113,
     "dailyMinutesDown": {
-      "2026-12-25": 1281,
+      "2026-12-26": 80,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -1452,8 +1452,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -1462,15 +1461,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/badges.roblox.com.ico",
     "slug": "badges-api-endpoint",
     "status": "up",
-    "uptime": "82.97%",
+    "uptime": "82.98%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 174,
     "timeDay": 253,
-    "timeWeek": 190,
-    "timeMonth": 191,
+    "timeWeek": 191,
+    "timeMonth": 192,
     "timeYear": 174,
     "dailyMinutesDown": {
       "2026-02-12": 6,
@@ -1483,18 +1482,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/billing.roblox.com.ico",
     "slug": "billing-api-endpoint",
     "status": "down",
-    "uptime": "48.28%",
+    "uptime": "48.27%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 102,
     "timeDay": 171,
-    "timeWeek": 95,
-    "timeMonth": 93,
+    "timeWeek": 97,
+    "timeMonth": 94,
     "timeYear": 102,
     "dailyMinutesDown": {
-      "2026-12-25": 1287,
+      "2026-12-26": 85,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -1857,8 +1857,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -1873,9 +1872,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 156,
-    "timeDay": 253,
-    "timeWeek": 204,
-    "timeMonth": 206,
+    "timeDay": 254,
+    "timeWeek": 200,
+    "timeMonth": 207,
     "timeYear": 155,
     "dailyMinutesDown": {
       "2026-02-13": 15,
@@ -1889,18 +1888,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/gamepersistence.roblox.com.ico",
     "slug": "datastore-api-endpoint",
     "status": "down",
-    "uptime": "46.98%",
+    "uptime": "46.97%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 96,
-    "timeDay": 163,
-    "timeWeek": 103,
-    "timeMonth": 105,
+    "timeDay": 165,
+    "timeWeek": 104,
+    "timeMonth": 106,
     "timeYear": 96,
     "dailyMinutesDown": {
-      "2026-12-25": 1293,
+      "2026-12-26": 91,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -2263,8 +2263,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -2279,12 +2278,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 139,
-    "timeDay": 229,
-    "timeWeek": 168,
+    "timeDay": 202,
+    "timeWeek": 169,
     "timeMonth": 173,
-    "timeYear": 138,
+    "timeYear": 137,
     "dailyMinutesDown": {
-      "2026-12-25": 1295,
+      "2026-12-26": 94,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -2647,8 +2647,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -2663,12 +2662,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 94,
-    "timeDay": 165,
-    "timeWeek": 109,
-    "timeMonth": 97,
+    "timeDay": 160,
+    "timeWeek": 106,
+    "timeMonth": 98,
     "timeYear": 94,
     "dailyMinutesDown": {
-      "2026-12-25": 1298,
+      "2026-12-26": 97,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -3031,8 +3031,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -3041,20 +3040,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/friends.roblox.com.ico",
     "slug": "friends-api-endpoint",
     "status": "down",
-    "uptime": "78.24%",
+    "uptime": "78.23%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "90.47%",
+    "uptimeYear": "90.42%",
     "time": 128,
-    "timeDay": 210,
-    "timeWeek": 127,
-    "timeMonth": 116,
+    "timeDay": 211,
+    "timeWeek": 128,
+    "timeMonth": 117,
     "timeYear": 128,
     "dailyMinutesDown": {
       "2026-02-09": 3,
       "2026-02-13": 17,
-      "2026-12-25": 1301,
+      "2026-12-26": 100,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -3097,18 +3097,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/presence.roblox.com.ico",
     "slug": "presence-api",
     "status": "down",
-    "uptime": "39.59%",
+    "uptime": "39.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 93,
-    "timeDay": 134,
-    "timeWeek": 93,
-    "timeMonth": 92,
+    "timeDay": 129,
+    "timeWeek": 95,
+    "timeMonth": 93,
     "timeYear": 93,
     "dailyMinutesDown": {
-      "2026-12-25": 1304,
+      "2026-12-26": 103,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -3471,8 +3472,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -3481,18 +3481,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/gamejoin.roblox.com.ico",
     "slug": "game-join-api-endpoint",
     "status": "down",
-    "uptime": "48.10%",
+    "uptime": "48.09%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 133,
-    "timeDay": 243,
-    "timeWeek": 188,
-    "timeMonth": 214,
+    "timeDay": 223,
+    "timeWeek": 190,
+    "timeMonth": 216,
     "timeYear": 132,
     "dailyMinutesDown": {
-      "2026-12-25": 1307,
+      "2026-12-26": 106,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -3855,8 +3856,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -3871,12 +3871,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 92,
-    "timeDay": 161,
-    "timeWeek": 112,
-    "timeMonth": 95,
+    "timeDay": 154,
+    "timeWeek": 113,
+    "timeMonth": 96,
     "timeYear": 92,
     "dailyMinutesDown": {
-      "2026-12-25": 1309,
+      "2026-12-26": 108,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -4239,8 +4240,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -4255,9 +4255,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 144,
-    "timeDay": 220,
+    "timeDay": 213,
     "timeWeek": 217,
-    "timeMonth": 212,
+    "timeMonth": 213,
     "timeYear": 143,
     "dailyMinutesDown": {
       "2026-02-05": 3,
@@ -4277,9 +4277,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 162,
-    "timeDay": 261,
-    "timeWeek": 232,
-    "timeMonth": 219,
+    "timeDay": 268,
+    "timeWeek": 233,
+    "timeMonth": 220,
     "timeYear": 162,
     "dailyMinutesDown": {
       "2026-02-03": 21,
@@ -4299,9 +4299,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 146,
-    "timeDay": 255,
-    "timeWeek": 187,
-    "timeMonth": 178,
+    "timeDay": 257,
+    "timeWeek": 185,
+    "timeMonth": 179,
     "timeYear": 146,
     "dailyMinutesDown": {
       "2026-01-30": 25,
@@ -4321,15 +4321,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/users.roblox.com.ico",
     "slug": "users-api-endpoint",
     "status": "up",
-    "uptime": "60.65%",
+    "uptime": "60.66%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "52.89%",
+    "uptimeYear": "52.93%",
     "time": 94,
-    "timeDay": 216,
-    "timeWeek": 148,
-    "timeMonth": 140,
+    "timeDay": 212,
+    "timeWeek": 142,
+    "timeMonth": 141,
     "timeYear": 94,
     "dailyMinutesDown": {
       "2026-06-15": 1271,
@@ -4502,8 +4502,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -4512,18 +4511,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/voice.roblox.com.ico",
     "slug": "voice-chat-api",
     "status": "down",
-    "uptime": "39.60%",
+    "uptime": "39.59%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 89,
-    "timeDay": 156,
-    "timeWeek": 115,
-    "timeMonth": 104,
+    "timeDay": 157,
+    "timeWeek": 116,
+    "timeMonth": 105,
     "timeYear": 89,
     "dailyMinutesDown": {
-      "2026-12-25": 1323,
+      "2026-12-26": 122,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -4886,8 +4886,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   }
 ]
